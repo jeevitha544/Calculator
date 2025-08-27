@@ -2,8 +2,8 @@
 
  
 operator = input("enter an operator(+ - * /):  ")
-num1 = float(input("enter 1st number: "))
-num2 = float(input("enter 2nd numver: "))
+num1 = float(input("Enter First number: "))
+num2 = float(input("Enter Second number: "))
 
 
 if operator =="+":
