@@ -1,23 +1,27 @@
-# python calculator
+# Python Calculator
 
- 
-operator = input("enter an operator(+ - * /):  ")
-num1 = float(input("enter 1st number: "))
-num2 = float(input("enter 2nd numver: "))
+try: 
+    operator = input("Enter an operator(+ - * /):  ")
+    num1 = float(input("Enter First number: "))
+    num2 = float(input("Enter Second number: "))
 
+    if operator =="+":
+        result = num1+num2
+        print(round(result, 2))
+    elif operator =="-":
+        result = num1-num2
+        print(round(result, 2))
+    elif operator =="*":
+        result = num1*num2
+        print(round(result, 2))
+    elif operator =="/": 
+        result = num1/num2
+        print(round(result, 2))
+    else: 
+        print(f"{operator} is not valid operator")
 
-if operator =="+":
-    result = num1+num2
-    print(round(result, 2))
-elif operator =="-":
-    result = num1-num2
-    print(round(result, 2))
-elif operator =="*":
-    result = num1*num2
-    print(round(result, 2))
-elif operator =="/": 
-    result = num1/num2
-    print(round(result, 2))
-else:
-    print(f"{operator} is not valid operator")
+except ValueError:
+    print("Value Error...")
 
+finally:
+    print("Finally Code Executed..")
