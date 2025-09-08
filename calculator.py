@@ -7,9 +7,7 @@ try:
     num2 = float(input("Enter Second number: "))
 =======
  
-operator = input("enter an operator(+ - * /):  ")
-num1 = float(input("Enter First number: "))
-num2 = float(input("Enter Second number: "))
+ 
 >>>>>>> 312ca9c793f583b7f90c32a20d8fd3439ea6c286
 
     if operator =="+":
