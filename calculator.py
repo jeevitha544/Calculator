@@ -1,15 +1,11 @@
 # Python Calculator
 
-<<<<<<< HEAD
+ 
 try: 
-    operator = input("Enter an operator(+ - * /):  ")
+    operator = input("Enter an Operator(+ - * /): ")
     num1 = float(input("Enter First number: "))
     num2 = float(input("Enter Second number: "))
-=======
  
- 
->>>>>>> 312ca9c793f583b7f90c32a20d8fd3439ea6c286
-
     if operator =="+":
         result = num1+num2
         print(round(result, 2))
@@ -20,13 +16,18 @@ try:
         result = num1*num2
         print(round(result, 2))
     elif operator =="/": 
-        result = num1/num2
-        print(round(result, 2))
+        if num2 !=0:
+            result = num1/num2
+            print(round(result, 2))
+        else:
+            raise ZeroDivisionError
     else: 
-        print(f"{operator} is not valid operator")
+        raise ValueError
 
 except ValueError:
-    print("Value Error...")
+    print("Error:✖️ Invalid Operator...Please enter Valid Operator..")
 
-finally:
-    print("Finally Code Executed..")
+except ZeroDivisionError:
+    print("Error: ✖️ Division By Zero is not allowed..")
+
+ 
